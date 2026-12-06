@@ -24,7 +24,7 @@ class _LeftDrawerState extends State<LeftDrawer> {
             ),
           ),
           ListTile(
-            leading: SizedBox(width: 24, height: 24, child: Center(child: Transform.translate(offset: Offset(0, -3), child: Text('ツ', style: TextStyle(fontSize: 20, fontWeight: FontWeight.w600))))),
+            leading: SizedBox(width: 24, height: 24, child: Center(child: Transform.translate(offset: Offset(0, -4), child: Text('ツ', style: TextStyle(fontSize: 20, fontWeight: FontWeight.w600))))),
             title: Text(l10n.emoticons),
             onTap: () {
               Navigator.of(context).pop();

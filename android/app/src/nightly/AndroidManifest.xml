@@ -1,0 +1,10 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+
+xmlns:tools="http://schemas.android.com/tools">
+      <!-- The difference of app name on Nightly build,
+            for more easily to see between it and fresh release.
+      -->
+    <application
+        android:label="Emotic Nightly"
+        tools:replace="android:label" />
+</manifest>

@@ -18,6 +18,7 @@ Future<List<String>?> readListOfStringFromUser(
         contentPadding: const EdgeInsets.all(16.0),
         children: [
           TextField(
+            textDirection: TextDirection.ltr,
             maxLines: null,
             autofocus: true,
             decoration: InputDecoration(

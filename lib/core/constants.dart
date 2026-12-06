@@ -4,8 +4,8 @@ const emoticonsSourceDbName = "emoticons_source.sqlite";
 const emoticonsSourceDbAsset = "assets/$emoticonsSourceDbName";
 const version = SemVer(
   major: 0,
-  minor: 1,
-  patch: 11,
+  minor: 25,
+  patch: 0,
 );
 
 const sqldbName = "emoticons_sqlite";

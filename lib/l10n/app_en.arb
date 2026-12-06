@@ -204,6 +204,7 @@
 
   "copied_link": "Copied link",
 
+  "source_repo": "Forked from",
   "source_code": "Source Code",
   "license": "License",
   "version": "Version",

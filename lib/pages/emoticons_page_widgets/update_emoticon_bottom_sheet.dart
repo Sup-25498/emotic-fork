@@ -110,6 +110,7 @@ class _UpdateEmoticonBottomSheetState extends State<UpdateEmoticonBottomSheet>
               TextField(
                 readOnly: readOnlyMode && widget.isEditMode,
                 controller: emoticonTextController,
+                textDirection: TextDirection.ltr,
                 decoration: InputDecoration(
                   border: OutlineInputBorder(),
                   label: Text(l10n.emoticon),

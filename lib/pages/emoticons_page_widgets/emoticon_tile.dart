@@ -24,7 +24,10 @@ class EmoticonTile extends StatelessWidget {
         ),
         selected: isSelected,
         selectedTileColor: Theme.of(context).colorScheme.primaryContainer,
-        title: Text(emoticon.text),
+        title: Text(
+          emoticon.text,
+          textDirection: TextDirection.ltr,
+        ),
         onTap: onTap,
         trailing: trailing,
       ),

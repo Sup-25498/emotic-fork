@@ -38,6 +38,7 @@ class _AboutForegroundState extends State<AboutForeground> {
                   children: [
                     const Divider(),
                     ListTile(
+                      leading: const Icon(Icons.account_tree),
                       onTap: () async {
                         await Clipboard.setData(
                             const ClipboardData(text: sourceLink));
@@ -45,15 +46,29 @@ class _AboutForegroundState extends State<AboutForeground> {
                           showSnackBar(context, text: l10n.copied_link);
                         }
                       },
-                      title: Text(l10n.source_code),
+                      title: Text(l10n.source_repo),
                       subtitle: const Text(sourceLink),
                     ),
                     ListTile(
+                      leading: const Icon(Icons.code),
+                      onTap: () async {
+                        await Clipboard.setData(
+                            const ClipboardData(text: "https://github.com/Sup-25498/emoticer"));
+                        if (context.mounted) {
+                          showSnackBar(context, text: l10n.copied_link);
+                        }
+                      },
+                      title: Text(l10n.source_code),
+                      subtitle: const Text("https://github.com/Sup-25498/emoticer"),
+                    ),
+                    ListTile(
+                      leading: const Icon(Icons.description_outlined),
                       onTap: () {},
                       title: Text(l10n.license),
                       subtitle: const Text("GPL-3.0"),
                     ),
                     ListTile(
+                      leading: const Icon(Icons.info_outline),
                       onTap: () async {
                         if (_tapCount < 2) {
                           _tapCount++;
@@ -62,7 +77,7 @@ class _AboutForegroundState extends State<AboutForeground> {
                           showSnackBar(context, text: l10n.easter_egg);
                           await Future.delayed(Durations.extralong2);
                           setState(() {
-                            _emoticonText = "—wO";
+                            _emoticonText = "\u2066—wO\u2069";
                           });
                           await Future.delayed(Durations.medium4);
                           setState(() {

@@ -31,7 +31,7 @@ if (keystorePropertiesFile.exists()) {
 
 android {
     namespace = "sup.emotic"
-    compileSdk = 35
+    compileSdk = 36
     ndkVersion = "27.0.12077973"
 
     compileOptions {
@@ -69,8 +69,8 @@ android {
             applicationIdSuffix ".debug"
         }
          profile {
-            applicationIdSuffix ".nightly"
-         }
+            applicationIdSuffix ".profile"
+        }
     }
 
    flavorDimensions "default"
@@ -79,6 +79,11 @@ android {
             signingConfig signingConfigs.release
        }
        fdroid {
+            signingConfig signingConfigs.debug
+       }
+       nightly {
+            applicationIdSuffix ".nightly"
+            signingConfig signingConfigs.release
        }
    }
 

@@ -44,6 +44,7 @@ class _CopyableEmoticonState extends State<CopyableEmoticon> {
         child: Padding(
           padding: const EdgeInsets.all(8.0),
           child: Text(
+            textDirection: TextDirection.ltr,
             widget.emoticon.text,
             style: Theme.of(context).textTheme.labelMedium?.copyWith(
                   fontSize: widget.textSize?.toDouble(),

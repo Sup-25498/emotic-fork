@@ -6,11 +6,4 @@ xmlns:tools="http://schemas.android.com/tools">
          to allow setting breakpoints, to provide hot reload, etc.
     -->
     <uses-permission android:name="android.permission.INTERNET"/>
-
-      <!-- The difference of app name on profile build,
-            for more easily to see between it and release.
-      -->
-    <application
-        android:label="Emotic Nightly"
-        tools:replace="android:label" />
 </manifest>
